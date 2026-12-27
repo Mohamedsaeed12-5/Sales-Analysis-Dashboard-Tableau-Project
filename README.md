@@ -47,5 +47,5 @@ You can explore the live version here:
 
 ## Author
 **Mohamed Saeed**  
-[www.linkedin.com/in/mohammed-saeed-4148b423b] | [https://www.novypro.com/profile_about/mohamed-saeed-1] | [mohammedsaaeed858@gmail.com]
+[LinkedIn](https://www.linkedin.com/in/mohammedsaeed12/) | [Portfolio](https://mohamed-saeed-bi.vercel.app) | [mohammedsaaeed858@gmail.com]
 
